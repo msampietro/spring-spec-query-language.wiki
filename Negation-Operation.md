@@ -7,7 +7,7 @@ e.g. _/movies?search=ranking!3_
 
 Hibernate: select […] **from movie** movie0_ **where movie0_.ranking<>3**
 
-### [**relatedEntity**] . [**attribute**]**!**[**value**]
+### [**relatedEntity**] . [**attribute**] **!** [**value**]
 e.g. _/movies?search=actors.id!100_
 
 Hibernate: select […] **from movie** movie0_ **inner join movie_actor** actors1_ on movie0_.id=actors1_.movie_id **inner join actor** actor2_ on actors1_.actor_id=actor2_.id **where actor2_.id<>100**
