@@ -3,14 +3,14 @@
 ### Usage
 
 ### [**attribute**] **:** [**\*value**]
-e.g. _/movies?search=name:\*wars
+e.g. _/movies?search=name:\*wars_
 
 Hibernate: select […] **from movie** movie0_ **where upper(movie0_.name) like ?**
 
 ? = %WARS
 
 ### [**relatedEntity**] . [**attribute**] **:** [**\*value**]
-e.g. _/movies?search=actors.lastName:\*niro
+e.g. _/movies?search=actors.lastName:\*niro_
 
 Hibernate: select […] **from movie** movie0_ **inner join movie_actor** actors1_ on movie0_.id=actors1_.movie_id **inner join actor** actor2_ on actors1_.actor_id=actor2_.id **where upper(actor2_.last_name) like ?**
 
