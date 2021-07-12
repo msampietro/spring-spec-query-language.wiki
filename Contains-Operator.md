@@ -1,4 +1,4 @@
-## Contains Operator (**:*value***)
+## Contains Operator (**:\*value\***)
 
 ### Usage
 
