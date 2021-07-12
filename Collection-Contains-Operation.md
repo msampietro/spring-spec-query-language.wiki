@@ -6,7 +6,7 @@ e.g:
 
 @ElementCollection
 
-private Set<String> nicknames = new HashSet<>();
+private Set\<String\> nicknames = new HashSet<>();
 
 ### Usage
 
