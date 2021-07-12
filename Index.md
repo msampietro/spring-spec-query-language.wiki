@@ -4,13 +4,13 @@ SpecificationBuilder<Movie> movieSpecBuilder = new SpecificationBuilderImpl<>(ob
 
 ## Search String Required Format
 
-### [**attribute**][**operation**][**value**]
+### [**attribute**] [**operation**] [**value**]
 e.g. _/movies?search=ranking>5_
 
-### [**relatedEntity**].[**attribute**][**operation**][**value**]
+### [**relatedEntity**] . [**attribute**] [**operation**] [**value**]
 e.g. _/movies?search=actors.lastName~deniro_
 
-### [**relatedEntity**].[**nestedRelatedEntity/ies**][**operation**]{[**attribute**]=[**value**]}
+### [**relatedEntity**] . [**nestedRelatedEntity/ies**] [**operation**] { [**attribute**] = [**value**] }
 e.g. _/movies?search=actors.genres:{name=drama}_
 
 encoded e.g: _/movies?search=actors.genres:%7Bname=drama%7D_
