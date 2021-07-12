@@ -1,3 +1,7 @@
+## Usage
+
+SpecificationBuilder<Movie> movieSpecBuilder = new SpecificationBuilderImpl<>(objectMapper, Movie.class); 
+
 ## Search String Required Format
 
 ### [**attribute**][**operation**][**value**]
