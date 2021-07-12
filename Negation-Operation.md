@@ -1,4 +1,4 @@
-## Negation Operator (**!**)
+## [ **!** ]
 
 ### Usage
 
