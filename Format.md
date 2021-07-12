@@ -1,15 +1,15 @@
 ## Search string format
 
 ### [**attribute**][**operation**][**value**]
-.e.g. _/controller?search=ranking>5_
+.e.g. _/movies?search=ranking>5_
 
 ### [**relatedEntity**].[**attribute**][**operation**][**value**]
-.e.g. _/controller?search=actors.lastName~deniro_
+.e.g. _/movies?search=actors.lastName~deniro_
 
 ### [**relatedEntity**].[**nestedRelatedEntity/ies**][**operation**]{[**attribute**]=[**value**]}
-.e.g. _/controller?search=actors.genres:{name=drama}_
+.e.g. _/movies?search=actors.genres:{name=drama}_
 
-encoded .e.g: _/controller?search=actors.genres:%7Bname=drama%7D_
+encoded .e.g: _/movies?search=actors.genres:%7Bname=drama%7D_
 
 { = %7B
 
