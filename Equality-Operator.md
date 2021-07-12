@@ -1,4 +1,4 @@
-## Equality Operator (**:**)
+## [**:**]
 
 ### Usage
 
