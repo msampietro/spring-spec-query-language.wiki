@@ -10,7 +10,7 @@ Hibernate: select […] **from movie** movie0_ **where movie0_.ranking=5**
 ### [**relatedEntity**].[**attribute**]**:**[**value**]
 .e.g. _/movies?search=actors.id:535_
 
-Hibernate: select […] **from movie** movie0_ inner join movie_actor actors1_ on movie0_.id=actors1_.movie_id inner join actor actor2_ on actors1_.actor_id=actor2_.id **where actor2_.id=535**
+Hibernate: select […] **from movie** movie0_ **inner join movie_actor** actors1_ on movie0_.id=actors1_.movie_id **inner join actor** actor2_ on actors1_.actor_id=actor2_.id **where actor2_.id=535**
 
 ### [**relatedEntity**].[**nestedRelatedEntity/ies**]**:**{[**attribute**]=[**value**]}
 .e.g. _/movies?search=actors.relatedGenres:{id=2}_
