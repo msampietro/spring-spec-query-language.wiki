@@ -2,7 +2,7 @@
 
 ### Usage
 
-### [**attribute**]**:**[***value***]
+### [**attribute**]**:**[**\*value\***]
 .e.g. _/movies?search=name:*wars*
 
 Hibernate: select […] **from movie** movie0_ **where upper(movie0_.name) like ?**
