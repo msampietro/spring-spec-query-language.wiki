@@ -1,4 +1,4 @@
-## Search string format
+## Search String Format
 
 ### [**attribute**][**operation**][**value**]
 .e.g. _/movies?search=ranking>5_
