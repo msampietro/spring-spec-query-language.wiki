@@ -1,6 +1,6 @@
 ## Equality Operator (**:**)
 
-Usage
+### Usage
 
 ### [**attribute**]**:**[**value**]
 .e.g. _/movies?search=ranking:5_
