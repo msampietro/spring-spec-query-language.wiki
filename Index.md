@@ -33,3 +33,15 @@ malformed request errors.
 * [Starts With](https://github.com/msampietro/spring-spec-query-language/wiki/Starts-With-Operation)
 * [Ends With](https://github.com/msampietro/spring-spec-query-language/wiki/Ends-With-Operation)
 * [Collection Contains](https://github.com/msampietro/spring-spec-query-language/wiki/Collection-Contains-Operator)
+
+## Search Concatenation Using AND Predicate [ **,** ]
+
+e.g: _/movies?search=ranking>5,name:*wars*_
+
+Hibernate: select […] **from movie** movie0_ **where movie0_.ranking>=5 and (upper(movie0_.name) like ?)**
+
+## Search Concatenation Using OR Predicate [ **'** ]
+
+e.g: _/movies?search=ranking>5'name:*wars*_
+
+Hibernate: select […] **from movie** movie0_ **where movie0_.ranking>=5 or upper(movie0_.name) like ?**
