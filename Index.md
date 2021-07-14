@@ -24,15 +24,15 @@ malformed request errors.
 
 ## Supported Operations:
 
-* [Equality](https://github.com/msampietro/spring-spec-query-language/wiki/Equality-Operator)
+* [Equality](https://github.com/msampietro/spring-spec-query-language/wiki/Equality-Operation)
 * [Negation](https://github.com/msampietro/spring-spec-query-language/wiki/Negation-Operation)
 * [GreaterThanOrEqual](https://github.com/msampietro/spring-spec-query-language/wiki/GreaterThanOrEqual-Operation)
 * [LessThanOrEqual](https://github.com/msampietro/spring-spec-query-language/wiki/LessThanOrEqual-Operation)
 * [Like](https://github.com/msampietro/spring-spec-query-language/wiki/Like-Operation)
-* [Contains](https://github.com/msampietro/spring-spec-query-language/wiki/Contains-Operator)
+* [Contains](https://github.com/msampietro/spring-spec-query-language/wiki/Contains-Operation)
 * [Starts With](https://github.com/msampietro/spring-spec-query-language/wiki/Starts-With-Operation)
 * [Ends With](https://github.com/msampietro/spring-spec-query-language/wiki/Ends-With-Operation)
-* [Collection Contains](https://github.com/msampietro/spring-spec-query-language/wiki/Collection-Contains-Operator)
+* [Collection Contains](https://github.com/msampietro/spring-spec-query-language/wiki/Collection-Contains-Operation)
 
 ## Search Concatenation Using AND Predicate [ **,** ]
 
